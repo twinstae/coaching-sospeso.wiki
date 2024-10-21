@@ -79,6 +79,6 @@
     - 장기적인 수혜자 → 코치 전환율
     - 공유하기나 언급, 추천을 통한 신규 가입 (referral)
 
-[[PRD 제품 요구사항 문서 - MVP](https://www.notion.so/PRD-MVP-11ffafd334bb8122a3b1dcee5f05baf1?pvs=21)](https://www.notion.so/PRD-MVP-11ffafd334bb8122a3b1dcee5f05baf1?pvs=21) 
+[PRD 제품 요구사항 문서 - MVP](https://www.notion.so/PRD-MVP-11ffafd334bb8122a3b1dcee5f05baf1?pvs=21) 
 
-[[와이어프레임](https://www.notion.so/11ffafd334bb81519634f0ac5c7adc7a?pvs=21)](https://www.notion.so/11ffafd334bb81519634f0ac5c7adc7a?pvs=21)
+[와이어프레임](https://www.notion.so/11ffafd334bb81519634f0ac5c7adc7a?pvs=21)
