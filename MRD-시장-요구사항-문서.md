@@ -65,7 +65,7 @@
     - SNS와 사이트 방문자와 전환율
     - 같은 사용자가 다시 소스페소를 발행하는지?
 - 코칭 효과
-    - [[ORS, SRS](https://az184419.vo.msecnd.net/emsb/lauriermac/documents/2019-2020/ors-srs-forms_emsb.pdf)](https://az184419.vo.msecnd.net/emsb/lauriermac/documents/2019-2020/ors-srs-forms_emsb.pdf) 결과 평가 척도, 세션 평가 척도
+    - [ORS, SRS](https://az184419.vo.msecnd.net/emsb/lauriermac/documents/2019-2020/ors-srs-forms_emsb.pdf) 결과 평가 척도, 세션 평가 척도
     - 코칭에서 설정한 목표 달성 혹은 행동 실천 여부
     - 6개월 뒤, 1년 뒤 추적
     - 질적 연구
@@ -78,7 +78,3 @@
     - 장기적인 수혜자 → 발행자 전환율
     - 장기적인 수혜자 → 코치 전환율
     - 공유하기나 언급, 추천을 통한 신규 가입 (referral)
-
-[PRD 제품 요구사항 문서 - MVP](https://www.notion.so/PRD-MVP-11ffafd334bb8122a3b1dcee5f05baf1?pvs=21) 
-
-[와이어프레임](https://www.notion.so/11ffafd334bb81519634f0ac5c7adc7a?pvs=21)
