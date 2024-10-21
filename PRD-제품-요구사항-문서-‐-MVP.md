@@ -62,7 +62,7 @@
     - 결제 계좌번호 안내
     - 소스페소의 사용방식 등에 대한 계약사항 등
 - (어드민) 결제 확인해야 하는 소스페소 현황
-- 소스페소 신청 ([[소스페소 신청서](https://www.notion.so/122fafd334bb80f1bbb4cdc73a7cedef?pvs=21)](https://www.notion.so/122fafd334bb80f1bbb4cdc73a7cedef?pvs=21))
+- 소스페소 신청
     - 소스페소 선택
     - 이메일과 연락처
     - 개인정보처리방침
